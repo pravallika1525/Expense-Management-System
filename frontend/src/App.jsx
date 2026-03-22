@@ -6,7 +6,7 @@ import CategoryForm from "./components/CategoryForm";
 import ExpenseList from "./components/ExpenseList";
 import ChartSection from "./components/ChartSection";
 
-const appName = "FinLog Nexus";
+const appName = "Expense Nexus";
 
 export default function App() {
   const [categories, setCategories] = useState([]);
@@ -48,7 +48,7 @@ export default function App() {
     <main className="container">
       <header className="hero">
         <h1>{appName}</h1>
-        <p>Modern MERN web edition of your FinLog expense tracker.</p>
+        <p>Modern MERN web edition of your expense tracker.</p>
       </header>
       <SummaryCards totals={stats.totals} />
       <section className="grid-2">
